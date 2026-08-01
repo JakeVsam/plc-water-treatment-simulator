@@ -1,0 +1,12 @@
+# Compiled executable
+*.exe
+
+# Log/history generated while running
+history.txt
+
+# VS Code settings
+.vscode/
+
+# Object files (future-proofing)
+*.o
+*.obj
